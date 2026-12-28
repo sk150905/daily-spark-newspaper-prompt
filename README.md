@@ -9,6 +9,6 @@
 - `editions/YYYY-MM-DD.html`: the stories for one day
 - `images/YYYY-MM-DD/`: that day's photos
 
-**Read it here:** https://sk150905.github.io/daily-spark-newspaper-prompt/ (works once GitHub Pages is turned on under Settings → Pages, branch `main`, folder `/ (root)`).
+**Read it here:** https://sk150905.github.io/daily-spark-newspaper-prompt/
 
 The stories are written by AI from search extracts, with source links under each one, so check the source before relying on anything important. Photos come from Wikimedia Commons; each caption gives the photographer and licence.
