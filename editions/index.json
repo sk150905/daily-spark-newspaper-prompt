@@ -1,0 +1,16 @@
+{
+ "editions":[
+  {"n":1,"date":"2026-12-28","label":"Monday, 28 December 2026"}
+ ],
+ "covered":{
+  "quiz":["Petrapole–Benapole crossing","Lok Sabha maximum strength 850","Strait of Hormuz","repo rate 6%","T-GNA"],
+  "explainers":["Sheikh Hasina's planned return to Bangladesh"],
+  "ai_tools":["Gemini Notebook (NotebookLM)"],
+  "words":["Brinkmanship"],
+  "terms":["Basis point"],
+  "abbreviations":["T-GNA"],
+  "people":["Ratan Tata"],
+  "concepts":["Inflation falling is not prices falling"],
+  "future_watch":["Grid-scale battery storage"]
+ }
+}
