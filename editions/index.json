@@ -1,16 +1,60 @@
 {
- "editions":[
-  {"n":1,"date":"2026-12-28","label":"Monday, 28 December 2026"}
+ "editions": [
+  {
+   "n": 2,
+   "date": "2026-12-29",
+   "label": "Tuesday, 29 December 2026"
+  },
+  {
+   "n": 1,
+   "date": "2026-12-28",
+   "label": "Monday, 28 December 2026"
+  }
  ],
- "covered":{
-  "quiz":["Petrapole–Benapole crossing","Lok Sabha maximum strength 850","Strait of Hormuz","repo rate 6%","T-GNA"],
-  "explainers":["Sheikh Hasina's planned return to Bangladesh"],
-  "ai_tools":["Gemini Notebook (NotebookLM)"],
-  "words":["Brinkmanship"],
-  "terms":["Basis point"],
-  "abbreviations":["T-GNA"],
-  "people":["Ratan Tata"],
-  "concepts":["Inflation falling is not prices falling"],
-  "future_watch":["Grid-scale battery storage"]
+ "covered": {
+  "quiz": [
+   "Year US–Cuba ties were restored (2015)",
+   "Mahanadi Water Disputes Tribunal",
+   "UN Security Council veto",
+   "November IIP growth 2.8%",
+   "High-pressure hydride superconductor",
+   "Petrapole–Benapole crossing",
+   "Lok Sabha maximum strength 850",
+   "Strait of Hormuz",
+   "repo rate 6%",
+   "T-GNA"
+  ],
+  "explainers": [
+   "Why the US struck Cuba",
+   "Sheikh Hasina's planned return to Bangladesh"
+  ],
+  "ai_tools": [
+   "ChatGPT study mode",
+   "Gemini Notebook (NotebookLM)"
+  ],
+  "words": [
+   "Sever",
+   "Brinkmanship"
+  ],
+  "terms": [
+   "Critical temperature",
+   "Basis point"
+  ],
+  "abbreviations": [
+   "MAF",
+   "T-GNA"
+  ],
+  "people": [
+   "W. C. Bonnerjee",
+   "Ratan Tata"
+  ],
+  "concepts": [
+   "The calendar effect",
+   "Inflation falling is not prices falling"
+  ],
+  "future_watch": [
+   "Post-quantum cryptography",
+   "Grid-scale battery storage"
+  ]
  }
 }
