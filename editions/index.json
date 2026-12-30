@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "n": 3,
+   "date": "2026-12-30",
+   "label": "Wednesday, 30 December 2026"
+  },
+  {
    "n": 2,
    "date": "2026-12-29",
    "label": "Tuesday, 29 December 2026"
@@ -13,6 +18,11 @@
  ],
  "covered": {
   "quiz": [
+   "US 'acknowledges' China's Taiwan claim",
+   "Presidential assent makes a bill law",
+   "UNSC Cuba meeting ended without a vote",
+   "GRIDCO 35% rise calculation",
+   "Grid-forming inverter",
    "Year US–Cuba ties were restored (2015)",
    "Mahanadi Water Disputes Tribunal",
    "UN Security Council veto",
@@ -25,34 +35,42 @@
    "T-GNA"
   ],
   "explainers": [
+   "Taiwan's status and the one-China wording",
    "Why the US struck Cuba",
    "Sheikh Hasina's planned return to Bangladesh"
   ],
   "ai_tools": [
+   "GitHub Copilot Student",
    "ChatGPT study mode",
    "Gemini Notebook (NotebookLM)"
   ],
   "words": [
+   "Ambiguity",
    "Sever",
    "Brinkmanship"
   ],
   "terms": [
+   "Grid-forming inverter",
    "Critical temperature",
    "Basis point"
   ],
   "abbreviations": [
+   "BSP",
    "MAF",
    "T-GNA"
   ],
   "people": [
+   "Vikram Sarabhai",
    "W. C. Bonnerjee",
    "Ratan Tata"
   ],
   "concepts": [
+   "Pass-through",
    "The calendar effect",
    "Inflation falling is not prices falling"
   ],
   "future_watch": [
+   "Maglev trains",
    "Post-quantum cryptography",
    "Grid-scale battery storage"
   ]
