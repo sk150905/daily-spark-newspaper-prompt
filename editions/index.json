@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "n": 4,
+   "date": "2026-12-31",
+   "label": "Thursday, 31 December 2026"
+  },
+  {
    "n": 3,
    "date": "2026-12-30",
    "label": "Wednesday, 30 December 2026"
@@ -18,6 +23,11 @@
  ],
  "covered": {
   "quiz": [
+   "Delimitation Commission two-year term",
+   "Odisha 32 Lok Sabha seats",
+   "Cuba denies US talks",
+   "Reading a rupee-dollar move",
+   "Pristine galaxy UMP-DLA-1",
    "US 'acknowledges' China's Taiwan claim",
    "Presidential assent makes a bill law",
    "UNSC Cuba meeting ended without a vote",
@@ -35,41 +45,49 @@
    "T-GNA"
   ],
   "explainers": [
+   "Delimitation Commission and how seats are shared",
    "Taiwan's status and the one-China wording",
    "Why the US struck Cuba",
    "Sheikh Hasina's planned return to Bangladesh"
   ],
   "ai_tools": [
+   "Perplexity",
    "GitHub Copilot Student",
    "ChatGPT study mode",
    "Gemini Notebook (NotebookLM)"
   ],
   "words": [
+   "Ratify",
    "Ambiguity",
    "Sever",
    "Brinkmanship"
   ],
   "terms": [
+   "Ultra-supercritical",
    "Grid-forming inverter",
    "Critical temperature",
    "Basis point"
   ],
   "abbreviations": [
+   "VGF",
    "BSP",
    "MAF",
    "T-GNA"
   ],
   "people": [
+   "Lewis Latimer",
    "Vikram Sarabhai",
    "W. C. Bonnerjee",
    "Ratan Tata"
   ],
   "concepts": [
+   "The gap and the ratio",
    "Pass-through",
    "The calendar effect",
    "Inflation falling is not prices falling"
   ],
   "future_watch": [
+   "Sodium-ion batteries",
    "Maglev trains",
    "Post-quantum cryptography",
    "Grid-scale battery storage"
